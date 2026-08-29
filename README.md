@@ -21,9 +21,7 @@
 
 ## ✨ Presentación
 
-**NOXIOUS MENU V3 Ultimate Edition** es un menu `client-side` para MTA:SA con interfaz profesional `dxDraw`, sistema de partículas, pestañas y funciones stealth pensadas para no ser detectadas por anti-cheats básicos. Incluye el modo exclusivo **DESTROYER TROLL**: vuelo sin volar + ametralladora de autos por la boca que explotan al impactar.
-
-Esta versión **FIXED** corrige el error `setElementTurnVelocity (a nil value)` y optimiza todas las funciones para ser `100% pcall` y sin `triggerServerEvent` / `createVehicle` detectable.
+**NOXIOUS MENU V1** es un menu `client-side` para MTA:SA con interfaz profesional `dxDraw`, sistema de partículas, pestañas y funciones stealth pensadas para no ser detectadas por anti-cheats básicos. Incluye el modo exclusivo **DESTROYER TROLL**: vuelo sin volar + ametralladora de autos por la boca que explotan al impactar.
 
 ---
 
