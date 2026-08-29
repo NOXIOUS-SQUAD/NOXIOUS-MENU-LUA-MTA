@@ -3,7 +3,7 @@
 > Menu privado para MTA:SA | Diseño profesional, partículas, ESP, vuelo stealth y función exclusiva **DESTROYER TROLL**
 
 ![Version](https://img.shields.io/badge/version-3.0-green?style=for-the-badge)
-![MTA](https://img.shields.io/badge/MTA:SA-1.5.9-blue?style=for-the-badge)
+![MTA](https://img.shields.io/badge/MTA:SA-1.6.0-blue?style=for-the-badge)
 ![Language](https://img.shields.io/badge/language-Lua-2C2D72?style=for-the-badge)
 ![Status](https://img.shields.io/badge/status-online-success?style=for-the-badge)
 
