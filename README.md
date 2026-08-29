@@ -100,7 +100,7 @@ CHEAT MTA/
 
 ---
 
-## 📥 Instalación (MTA Resource)
+## 📥 Instalación (Usa executor de lua)
 
 1. Usar ejecutor de lua, copiar todo el codigo y pegar en el executor
 5. Ejecutalo y el menu abre a la tecla `P`
