@@ -1,4 +1,4 @@
-# THO MENU V3 - ULTIMATE EDITION 👁️🔥
+# NOXIOUS MENU LUA V1 👁️🔥
 
 > Menu privado para MTA:SA | Diseño profesional, partículas, ESP, vuelo stealth y función exclusiva **DESTROYER TROLL**
 
@@ -13,7 +13,7 @@
 
 | Menu Principal | Visual ESP | Extra - Destroyer |
 |---|---|---|
-| ![Menu 1](1.PNG) | ![Menu 2](2.PNG) | ![Menu 3](3.PNG) |
+| ![Menu 1](1.png) | ![Menu 2](2.png) | ![Menu 3](3.png) |
 
 > **Key `P`** para abrir/cerrar | **F12 / DELETE** = PANIC instantáneo
 
@@ -21,7 +21,7 @@
 
 ## ✨ Presentación
 
-**THO MENU V3 Ultimate Edition** es un menu `client-side` para MTA:SA con interfaz profesional `dxDraw`, sistema de partículas, pestañas y funciones stealth pensadas para no ser detectadas por anti-cheats básicos. Incluye el modo exclusivo **DESTROYER TROLL**: vuelo sin volar + ametralladora de autos por la boca que explotan al impactar.
+**NOXIOUS MENU V3 Ultimate Edition** es un menu `client-side` para MTA:SA con interfaz profesional `dxDraw`, sistema de partículas, pestañas y funciones stealth pensadas para no ser detectadas por anti-cheats básicos. Incluye el modo exclusivo **DESTROYER TROLL**: vuelo sin volar + ametralladora de autos por la boca que explotan al impactar.
 
 Esta versión **FIXED** corrige el error `setElementTurnVelocity (a nil value)` y optimiza todas las funciones para ser `100% pcall` y sin `triggerServerEvent` / `createVehicle` detectable.
 
@@ -31,14 +31,14 @@ Esta versión **FIXED** corrige el error `setElementTurnVelocity (a nil value)` 
 
 ```
 CHEAT MTA/
-├── THO MENU LUA.txt      # Código principal (1583 líneas) - Client-Side
+├── NOXIOUS MENU LUA.txt      # Código principal (1583 líneas) - Client-Side
 ├── 1.PNG                 # Screenshot Menu WEAPONS
 ├── 2.PNG                 # Screenshot Menu VISUAL / ESP
 ├── 3.PNG                 # Screenshot Menu EXTRA / Destroyer
 └── README.md             # Este archivo
 ```
 
-### Archivo Principal `THO MENU LUA.txt`
+### Archivo Principal `NOXIOUS MENU LUA.txt`
 
 | Bloque | Líneas | Descripción |
 |---|---|---|
@@ -102,17 +102,8 @@ CHEAT MTA/
 
 ## 📥 Instalación (MTA Resource)
 
-1. Crea una carpeta `tho_menu` en `server/mods/deathmatch/resources/`
-2. Copia `THO MENU LUA.txt` como `client.lua`
-3. Crea `meta.xml`:
-```xml
-<meta>
-    <info name="THO MENU V3" author="THO" version="3.0" type="script" />
-    <script src="client.lua" type="client" />
-</meta>
-```
-4. `refresh` + `start tho_menu` en consola o panel
-5. Entra al servidor y presiona `P`
+1. Usar ejecutor de lua, copiar todo el codigo y pegar en el executor
+5. Ejecutalo y el menu abre a la tecla `P`
 
 ---
 
@@ -136,12 +127,11 @@ CHEAT MTA/
 
 ## 🛡️ Anti-Cheat
 
-- `safeSetTurnVelocity` fix para `setElementTurnVelocity(nil)`
+- `safeSetTurnVelocity` para `setElementTurnVelocity(nil)`
 - Sin `setElementData("godmode")`, sin `health 1000`, sin `9999 ammo` spam
 - Timers con handle y `killTimer` en `reset/panic/resourceStop`
 - Solo `mouse1` dispara (CTRL ya no dispara)
 - Vehículos reutilizados, no `createVehicle`
-- Todo `pcall()` para evitar errores en consola `custom:546`
 
 ---
 
@@ -151,4 +141,4 @@ Solo para fines educativos y pruebas en servidores propios. El uso en servidores
 
 ---
 
-**THO MENU © 2025 | V3 FIXED + DESTROYER TROLL | DISCORD: discord.gg/uPESr5v7yQ**
+**NOXIOUS MENU © 2026 | VERSION 1 | DISCORD: discord.gg/uPESr5v7yQ**
